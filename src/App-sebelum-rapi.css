@@ -1,0 +1,1251 @@
+﻿#root {
+  min-height: 100vh;
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #fff;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #f4e5eb;
+  flex-shrink: 0;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+
+.brand-icon {
+  width: 43px;
+  height: 43px;
+  background: #fce4ed;
+  color: #d66b94;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  font-size: 25px;
+}
+
+.sidebar-brand h2 {
+  margin: 0;
+  font-size: 21px;
+  color: #bd6689;
+}
+
+.sidebar-brand p,
+.header-profile p {
+  margin: 2px 0 0;
+  color: #a99aa2;
+  font-size: 12px;
+}
+
+.menu-label {
+  color: #b7a6ae;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sidebar-menu a {
+  padding: 13px 15px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #887780;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.sidebar-menu a span {
+  font-size: 19px;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+  background: #fceaf1;
+  color: #c45e87;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding: 17px;
+  background: #fff1f6;
+  border-radius: 13px;
+  color: #bd7894;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.sidebar-bottom p {
+  margin: 2px 0;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 28px 38px 45px;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header-greeting,
+.welcome-label {
+  color: #c97898;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin: 0 0 5px;
+}
+
+.top-header h1 {
+  margin: 0;
+  font-size: 25px;
+  color: #493b43;
+}
+
+.header-profile {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.header-profile strong {
+  font-size: 14px;
+}
+
+.profile-avatar {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f4dce7;
+  color: #b75f84;
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.dashboard-page,
+.page-content {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.welcome-card {
+  background: linear-gradient(120deg, #f9dce8, #fcecf2);
+  border-radius: 18px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.welcome-card h2 {
+  margin: 8px 0;
+  color: #854b65;
+  font-size: 25px;
+}
+
+.welcome-card p:not(.welcome-label) {
+  color: #987487;
+  margin: 0;
+  font-size: 14px;
+}
+
+.welcome-decoration {
+  color: #bd7895;
+  font-size: 25px;
+  font-weight: 800;
+  opacity: 0.7;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.stat-card,
+.content-card {
+  background: #fff;
+  border: 1px solid #f2e7ec;
+  border-radius: 15px;
+  padding: 21px;
+  box-shadow: 0 4px 15px rgba(150, 100, 120, 0.035);
+}
+
+.stat-card p {
+  margin: 0;
+  color: #917e87;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.stat-card h3 {
+  margin: 12px 0 4px;
+  font-size: 29px;
+  color: #c5688e;
+}
+
+.stat-card span {
+  color: #aa9ba2;
+  font-size: 11px;
+}
+
+.dashboard-content {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 18px;
+}
+
+.content-card h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  color: #5b4651;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section-heading p {
+  margin: 0;
+  color: #a2949b;
+  font-size: 12px;
+}
+
+.upcoming-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.upcoming-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #f5edf0;
+}
+
+.upcoming-item:last-child {
+  border-bottom: 0;
+}
+
+.upcoming-item strong {
+  font-size: 13px;
+}
+
+.upcoming-item p {
+  margin: 4px 0 0;
+  color: #a2949b;
+  font-size: 12px;
+}
+
+.upcoming-item > span {
+  color: #bc6c8d;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.motivation-card {
+  background: #fff4f8;
+}
+
+.motivation-card > p {
+  color: #987b89;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.motivation-card .motivation-text {
+  margin-top: 25px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 10px;
+  color: #bd6d90;
+  font-weight: 700;
+}
+
+.page-intro h2 {
+  margin: 0 0 5px;
+  font-size: 23px;
+}
+
+.page-intro p {
+  margin: 0;
+  color: #a2949b;
+  font-size: 13px;
+}
+
+.task-form,
+.note-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  margin-top: 18px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #eadde3;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #594650;
+  font-size: 13px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #d68aa7;
+  box-shadow: 0 0 0 3px #fcecf2;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.task-form button,
+.note-form button {
+  border: 0;
+  border-radius: 9px;
+  padding: 12px 17px;
+  background: #cf7e9e;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.task-form button:hover,
+.note-form button:hover {
+  background: #b96386;
+}
+
+.task-form .cancel-button {
+  background: #eee5e9;
+  color: #806b76;
+}
+
+.task-toolbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.task-toolbar input {
+  flex: 1;
+}
+
+.task-toolbar select {
+  max-width: 180px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid #f3e9ee;
+}
+
+.task-info h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.task-info p,
+.task-info > span {
+  color: #a08f98;
+  font-size: 12px;
+  margin: 4px 0;
+}
+
+.completed-title {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+
+.priority {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 20px;
+  margin-left: 8px !important;
+}
+
+.priority-rendah {
+  background: #e9f5eb;
+  color: #548d60 !important;
+}
+
+.priority-sedang {
+  background: #fff2dc;
+  color: #b1843f !important;
+}
+
+.priority-tinggi {
+  background: #fde8ed;
+  color: #c65f7c !important;
+}
+
+.task-actions {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.task-actions button,
+.delete-button {
+  border: 0;
+  background: #f8eaf0;
+  color: #b86687;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.task-actions .delete-button,
+.delete-button {
+  background: #fff0f0;
+  color: #c66c6c;
+}
+
+.empty-message {
+  color: #a99aa2;
+  font-size: 13px;
+  padding: 15px 0;
+}
+
+.calendar-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.calendar-heading h3 {
+  text-transform: capitalize;
+}
+
+.calendar-heading span {
+  font-size: 12px;
+  color: #a2949b;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.calendar-day-name {
+  text-align: center;
+  padding: 10px 0;
+  color: #b36d8b;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.calendar-cell {
+  min-height: 90px;
+  border: 1px solid #f1e7ec;
+  border-radius: 9px;
+  padding: 8px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.today-cell {
+  background: #fff0f5;
+  border-color: #d991ac;
+}
+
+.calendar-date {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.calendar-task {
+  margin-top: 6px;
+  padding: 4px;
+  background: #f9dfe9;
+  color: #a95679;
+  border-radius: 5px;
+  font-size: 9px;
+  overflow-wrap: anywhere;
+}
+
+.empty-cell {
+  background: #fffafb;
+}
+
+.reminder-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.reminder-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f3e9ee;
+}
+
+.reminder-icon {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #fff0f3;
+  color: #c56c8c;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+}
+
+.reminder-info {
+  flex: 1;
+}
+
+.reminder-info strong {
+  font-size: 14px;
+}
+
+.reminder-info p,
+.reminder-info span {
+  display: block;
+  color: #a2949b;
+  font-size: 12px;
+  margin: 4px 0;
+}
+
+.reminder-status {
+  color: #b96989;
+  background: #fcecf2;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.note-form {
+  grid-template-columns: 1fr;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.note-card {
+  min-width: 0;
+}
+
+.note-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.note-card > p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #8f7d86;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.note-card > span {
+  color: #b49ca8;
+  font-size: 11px;
+}
+
+@media (max-width: 1000px) {
+  .sidebar {
+    width: 210px;
+  }
+
+  .main-content {
+    padding: 25px 22px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 15px;
+    border-right: 0;
+    border-bottom: 1px solid #f4e5eb;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 15px;
+  }
+
+  .menu-label,
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .sidebar-menu {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 7px;
+  }
+
+  .sidebar-menu a {
+    flex-shrink: 0;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .main-content {
+    padding: 20px 14px;
+  }
+
+  .top-header h1 {
+    font-size: 20px;
+  }
+
+  .welcome-card {
+    padding: 22px;
+  }
+
+  .welcome-card h2 {
+    font-size: 20px;
+  }
+
+  .welcome-decoration {
+    display: none;
+  }
+
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  .stat-card h3 {
+    font-size: 24px;
+  }
+
+  .task-form {
+    grid-template-columns: 1fr;
+  }
+
+  .task-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .task-toolbar {
+    flex-direction: column;
+  }
+
+  .task-toolbar select {
+    max-width: none;
+  }
+
+  .calendar-cell {
+    min-height: 65px;
+    padding: 4px;
+  }
+
+  .calendar-task {
+    font-size: 8px;
+  }
+
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reminder-item {
+    flex-wrap: wrap;
+  }
+}
+
+
+/* PERBAIKAN KALENDER */
+.calendar-heading {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 12px;
+}
+
+.calendar-heading h3 {
+  margin: 0;
+  text-align: center;
+  color: #b86687;
+}
+
+.calendar-heading button {
+  border: 1px solid #edcbd9;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: #fff4f8;
+  color: #a95679;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.calendar-heading button:last-child {
+  justify-self: end;
+}
+
+.calendar-heading button:hover {
+  background: #cf7e9e;
+  color: white;
+}
+
+.calendar-cell {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  font-family: inherit;
+  color: #5b4651;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button.calendar-cell:hover {
+  background: #fff0f5;
+  border-color: #cf7e9e;
+  transform: translateY(-2px);
+}
+
+button.calendar-cell.selected-cell {
+  background: #f9dfe9;
+  border: 2px solid #cf7e9e;
+}
+
+button.calendar-cell.today-cell {
+  border-color: #d99ab3;
+}
+
+.empty-cell {
+  cursor: default;
+  pointer-events: none;
+  background: #faf7f8;
+}
+
+.calendar-date {
+  font-size: 14px;
+}
+
+.calendar-task {
+  display: block;
+  width: 100%;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* PERBAIKAN NOTES */
+.note-form {
+  grid-template-columns: 1fr;
+}
+
+.note-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.note-actions button {
+  width: auto;
+  min-width: 130px;
+  cursor: pointer;
+}
+
+.note-actions .cancel-button {
+  background: #eee5e9;
+  color: #806b76;
+}
+
+.note-actions .cancel-button:hover {
+  background: #e3d5dc;
+}
+
+.content-card > button {
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 18px;
+  background: #cf7e9e;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.content-card > button:hover {
+  background: #b96386;
+}
+
+@media (max-width: 600px) {
+  .calendar-heading {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .calendar-heading h3 {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .calendar-heading button {
+    grid-row: 2;
+  }
+
+  .calendar-cell {
+    min-height: 58px;
+  }
+}
+
+.calendar-month-title {
+  text-align: center;
+  text-transform: capitalize;
+  color: #b86687;
+  margin-bottom: 18px;
+}
+
+.calendar-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #f2e7ec;
+}
+
+.calendar-navigation button {
+  border: 1px solid #edcbd9;
+  border-radius: 9px;
+  padding: 10px 18px;
+  background: #fff4f8;
+  color: #a95679;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.calendar-navigation button:hover {
+  background: #cf7e9e;
+  color: white;
+}
+
+
+.schedule-card {
+  overflow: hidden;
+}
+
+.schedule-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  text-align: left;
+}
+
+.schedule-table th {
+  background: #fff0f5;
+  color: #a95679;
+  padding: 14px 12px;
+  border: 1px solid #f0dce5;
+  white-space: nowrap;
+}
+
+.schedule-table td {
+  padding: 13px 12px;
+  border: 1px solid #f0e5ea;
+  color: #5b4651;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+  background: #fff9fb;
+}
+
+.schedule-table tbody tr:hover {
+  background: #fff0f5;
+}
+
+.schedule-note {
+  margin-top: 15px;
+  color: #927887;
+  font-size: 13px;
+}
+
+
+.schedule-table {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+  background: #fff;
+  text-align: center;
+  font-size: 13px;
+}
+
+.schedule-table th {
+  background: #f8dce8;
+  color: #70465a;
+  padding: 12px 10px;
+  border: 1px solid #dfbdcc;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.schedule-table td {
+  padding: 11px 10px;
+  border: 1px solid #e5d5dd;
+  color: #55434c;
+  vertical-align: middle;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+  background: #fff7fa;
+}
+
+.schedule-table tbody tr:hover {
+  background: #fceaf1;
+}
+
+.schedule-table td:nth-child(3) {
+  text-align: left;
+  min-width: 190px;
+}
+
+.schedule-table td:nth-child(10) {
+  min-width: 180px;
+}
+
+
+.schedule-card {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #f0d5e1;
+}
+
+.schedule-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.schedule-table th {
+  background: #f4cddd;
+  color: #78465d;
+  border-color: #e8bfd0;
+}
+
+.schedule-table th:first-child {
+  border-top-left-radius: 10px;
+}
+
+.schedule-table th:last-child {
+  border-top-right-radius: 10px;
+}
+
+.schedule-table tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 10px;
+}
+
+.schedule-table tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 10px;
+}
+
+
+/* Tampilan tabel mengikuti website profil */
+.schedule-card {
+  padding: 30px;
+  background: white;
+  border: 1px solid #f2dce6;
+  border-radius: 22px;
+  box-shadow: 0 8px 24px #a94f740d;
+}
+
+.schedule-table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+}
+
+.schedule-table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: 12px;
+  text-align: center;
+  background: white;
+}
+
+.schedule-table th {
+  padding: 12px 9px;
+  background: #d98aaa;
+  color: white;
+  text-align: center;
+  border: none;
+  font-weight: 600;
+}
+
+.schedule-table td {
+  padding: 10px 9px;
+  border: none;
+  border-bottom: 1px solid #f2dce6;
+  text-align: center;
+  color: #604655;
+}
+
+.schedule-table tbody tr:nth-child(even) {
+  background: #fff7fa;
+}
+
+.schedule-table tbody tr:hover {
+  background: #fae7ef;
+}
+
+.schedule-table td:nth-child(3) {
+  text-align: center;
+  min-width: 190px;
+}
+
+.schedule-table td:nth-child(10) {
+  min-width: 180px;
+}
+
+.schedule-note {
+  display: none;
+}
+
+
+/* Warna dan ketebalan tulisan menu sidebar */
+.sidebar-menu a {
+  color: #d46f98;
+  font-weight: 600;
+}
+
+.sidebar-menu a:hover {
+  color: #bd527f;
+}
+
+.sidebar-menu a.active {
+  color: #c65383;
+  font-weight: 700;
+}
+
+
+/* Judul halaman utama */
+.page-intro h2,
+.top-header h1 {
+  color: #d46f98;
+  font-weight: 700;
+}
+
+
+/* Mengubah tulisan gelap menjadi pink, kecuali tabel jadwal kuliah */
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4,
+.main-content strong,
+.main-content b,
+.main-content label,
+.main-content .calendar-date,
+.main-content .task-info h3,
+.main-content .upcoming-item strong,
+.main-content .reminder-info strong,
+.main-content .header-profile strong {
+  color: #d46f98;
+  font-weight: 700;
+}
+
+/* Jadwal kuliah tetap menggunakan warna semula */
+.schedule-table th {
+  color: white;
+}
+
+.schedule-table td {
+  color: #604655;
+}
+
+
+/* Warna pink untuk bagian dashboard */
+.welcome-card h2,
+.stat-card p,
+.stat-card span,
+.section-heading h3,
+.section-heading p,
+.empty-message,
+.motivation-card h3,
+.motivation-card > p,
+.upcoming-item strong,
+.upcoming-item p,
+.upcoming-item span {
+  color: #d46f98;
+}
+
+
+/* Warna pink untuk kalender akademik */
+.calendar-month-title,
+.calendar-day-name,
+.calendar-date,
+.calendar-task,
+.calendar-card + .content-card h3,
+.calendar-card + .content-card strong,
+.calendar-card + .content-card p,
+.calendar-card + .content-card span {
+  color: #d46f98;
+}
+
+.calendar-navigation button {
+  color: #d46f98;
+  font-weight: 700;
+}
+
+.calendar-cell {
+  color: #d46f98;
+}
+
+
+/* Warna pink untuk halaman daftar tugas */
+.task-form-card h3,
+.task-form-card label,
+.task-info h3,
+.task-info p,
+.task-info > span:not(.priority),
+.task-toolbar input,
+.task-toolbar select {
+  color: #d46f98;
+}
+
+.task-form-card input::placeholder,
+.task-form-card textarea::placeholder,
+.task-toolbar input::placeholder {
+  color: #d48aa6;
+  opacity: 1;
+}
+
+.task-form-card input,
+.task-form-card textarea,
+.task-form-card select,
+.task-toolbar input,
+.task-toolbar select {
+  color: #d46f98;
+}
+
+.task-form-card h3,
+.task-info h3 {
+  font-weight: 700;
+}
+
+
+/* Warna pink untuk halaman pengingat tugas */
+.page-content .page-intro h2,
+.page-content .page-intro p,
+.section-heading h3,
+.section-heading p,
+.reminder-info strong,
+.reminder-info p,
+.reminder-info span,
+.reminder-status,
+.empty-message {
+  color: #d46f98;
+}
+
+.reminder-info strong,
+.section-heading h3 {
+  font-weight: 700;
+}
+
+
+/* Warna pink untuk halaman catatan belajar */
+.note-form input,
+.note-form textarea,
+.note-card h3,
+.note-card p,
+.note-card span,
+.note-card-heading h3,
+.note-form + .note-actions,
+.empty-message {
+  color: #d46f98;
+}
+
+.note-form input::placeholder,
+.note-form textarea::placeholder {
+  color: #d48aa6;
+  opacity: 1;
+}
+
+.note-form input,
+.note-form textarea {
+  font-weight: 600;
+}
+
+.note-card h3,
+.note-card-heading h3 {
+  font-weight: 700;
+}
+
